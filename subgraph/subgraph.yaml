@@ -1,0 +1,6 @@
+specVersion: 0.0.2
+description: Apex Finance subgraph
+repository: https://github.com/your-org/apex-complete
+schema:
+  file: ./schema.graphql
+dataSources: []
